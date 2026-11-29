@@ -1,0 +1,61 @@
+iso3,country,year,series,value_usd_m,model
+IND,India,2026,p10,99970.17022915793,ensemble
+IND,India,2026,base,104233.6502043324,ensemble
+IND,India,2026,p90,112251.39951317498,ensemble
+IND,India,2027,p10,105846.32575497466,ensemble
+IND,India,2027,base,111430.78279054817,ensemble
+IND,India,2027,p90,123143.13013441942,ensemble
+IND,India,2028,p10,109403.0910680121,ensemble
+IND,India,2028,base,117473.62778162143,ensemble
+IND,India,2028,p90,133231.26165731516,ensemble
+IND,India,2029,p10,112689.59775297568,ensemble
+IND,India,2029,base,122498.84510940616,ensemble
+IND,India,2029,p90,140241.9284353513,ensemble
+IND,India,2030,p10,115218.99897596973,ensemble
+IND,India,2030,base,127203.4819757345,ensemble
+IND,India,2030,p90,138705.1393504778,ensemble
+CHN,China,2026,p10,347885.50350902264,arima_auto
+CHN,China,2026,base,362346.0442069644,arima_auto
+CHN,China,2026,p90,374663.1007634239,arima_auto
+CHN,China,2027,p10,359711.0208933861,arima_auto
+CHN,China,2027,base,391903.7356776099,arima_auto
+CHN,China,2027,p90,419975.80928638275,arima_auto
+CHN,China,2028,p10,374155.2039998623,arima_auto
+CHN,China,2028,base,423872.53978227277,arima_auto
+CHN,China,2028,p90,456780.0033062859,arima_auto
+CHN,China,2029,p10,390162.5642553221,arima_auto
+CHN,China,2029,base,458449.1384620895,arima_auto
+CHN,China,2029,p90,493099.20768814767,arima_auto
+CHN,China,2030,p10,406822.28047884605,arima_auto
+CHN,China,2030,base,495846.25761459087,arima_auto
+CHN,China,2030,p90,530429.5164814523,arima_auto
+PAK,Pakistan,2026,p10,11396.363275044505,arima_auto
+PAK,Pakistan,2026,base,11996.473663845418,arima_auto
+PAK,Pakistan,2026,p90,12407.64864744752,arima_auto
+PAK,Pakistan,2027,p10,10925.334560015282,arima_auto
+PAK,Pakistan,2027,base,12489.775245307477,arima_auto
+PAK,Pakistan,2027,p90,12999.007946566579,arima_auto
+PAK,Pakistan,2028,p10,10846.711741959743,arima_auto
+PAK,Pakistan,2028,base,13054.899133983463,arima_auto
+PAK,Pakistan,2028,p90,13873.748155439207,arima_auto
+PAK,Pakistan,2029,p10,10316.782115264261,arima_auto
+PAK,Pakistan,2029,base,13645.593139277218,arima_auto
+PAK,Pakistan,2029,p90,14552.669144987254,arima_auto
+PAK,Pakistan,2030,p10,10544.914005285342,arima_auto
+PAK,Pakistan,2030,base,14263.014230265726,arima_auto
+PAK,Pakistan,2030,p90,15143.32539612227,arima_auto
+USA,United States,2026,p10,907552.7047383481,ensemble
+USA,United States,2026,base,926421.749874193,ensemble
+USA,United States,2026,p90,1070486.896464863,ensemble
+USA,United States,2027,p10,889905.9659480454,ensemble
+USA,United States,2027,base,925195.1448759648,ensemble
+USA,United States,2027,p90,1099534.3131024519,ensemble
+USA,United States,2028,p10,864447.6903444171,ensemble
+USA,United States,2028,base,928777.485255562,ensemble
+USA,United States,2028,p90,1132546.4954723513,ensemble
+USA,United States,2029,p10,832853.0594096686,ensemble
+USA,United States,2029,base,934688.233699944,ensemble
+USA,United States,2029,p90,1165505.8213696077,ensemble
+USA,United States,2030,p10,816325.3797490707,ensemble
+USA,United States,2030,base,941751.4897580164,ensemble
+USA,United States,2030,p90,1137256.3977126346,ensemble
