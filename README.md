@@ -4,6 +4,8 @@ An end-to-end analytics project on public defence data, with a focus on India. I
 arms-import supplier dependency, forecasting, country clustering and anomaly detection, delivered as an
 interactive Streamlit dashboard with an automated PDF summary.
 
+# link : https://india-defence-analytics.streamlit.app/
+
 ## What it does
 - **Spending:** SIPRI military expenditure for ~175 countries (constant US$, % of GDP, % of government spending), benchmarking India against China, Pakistan and the USA.
 - **Arms imports:** supplier shares and Herfindahl-Hirschman Index (HHI) concentration for India, Pakistan and China, plus an arms-transfer network view.
